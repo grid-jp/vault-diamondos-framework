@@ -1,0 +1,22 @@
+{
+  "name": "vault-diamondos-framework",
+  "version": "1.0.0",
+  "description": "Diamond OS — South Africa Sovereign Operating System. GDP Framework Architecture for economic convergence and crime-to-income conversion.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "diamond-os",
+    "vault-protocol",
+    "south-africa",
+    "sovereign-operating-system",
+    "gdp-framework"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
